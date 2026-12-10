@@ -1,0 +1,19 @@
+# Dataset & hasil eksperimen (tidak ikut terunggah ke GitHub)
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+hasil_outputs_pcb.zip
+
+# Cache Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Environment lokal
+.venv/
+venv/
+.env
